@@ -1,0 +1,306 @@
+/* ===========================
+   GLOBAL
+=========================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    scroll-behavior:smooth;
+}
+
+body{
+    font-family:'Poppins','Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background:#98cbf5;
+    color:#15b151;
+    line-height:1.7;
+}
+
+.container{
+    width:90%;
+    max-width:1000px;
+    margin:auto;
+}
+
+section{
+    padding:20px 0;
+}
+
+h1,h2,h3{
+    font-weight:600;
+}
+
+a{
+    text-decoration:rgb(55, 184, 51);
+    color:inherit;
+}
+
+/* ===========================
+   HEADER
+=========================== */
+
+header{
+    position:fixed;
+    width:100%;
+    top:0;
+    left:0;
+    background:#5bb9f0;
+    z-index:1000;
+    box-shadow:0 3px 10px rgba(0,0,0,.3);
+}
+
+header .container{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:18px 0;
+}
+
+.logo{
+    color:#156640;
+    font-size:30px;
+}
+
+nav ul{
+    display:flex;
+    list-style:none;
+    gap:20px;
+}
+
+nav a{
+    transition:.3s;
+}
+
+nav a:hover{
+    color:#e93313;
+}
+
+.menu-btn{
+    display:none;
+    font-size:28px;
+    cursor:pointer;
+}
+
+/* ===========================
+   HERO
+=========================== */
+
+.hero{
+    min-height:100vh;
+    display:flex;
+    align-items:center;
+    text-align:center;
+}
+
+.hero h1{
+    font-size:54px;
+    margin-bottom:15px;
+}
+
+.hero h3{
+    color:#5ea5e7;
+    margin-bottom:20px;
+}
+
+.hero p{
+    max-width:650px;
+    margin:auto;
+    color:#1f2408;
+}
+
+.buttons{
+    margin-top:30px;
+}
+
+.btn,
+.btn-outline{
+    display:inline-block;
+    padding:10px 20px;
+    border-radius:6px;
+    transition:.3s;
+    margin:10px;
+}
+
+.btn{
+    background:#3bb9f3;
+    color:#fff;
+}
+
+.btn:hover{
+    background:#7e3ff2;
+}
+
+.btn-outline{
+    border:2px solid #0c9780;
+}
+
+.btn-outline:hover{
+    background:#5cb6ff;
+}
+
+/* ===========================
+   ABOUT
+=========================== */
+
+#about p{
+    margin:10px 0;
+    color:#0e0101;
+}
+
+/* ===========================
+   SKILLS
+=========================== */
+
+.skills{
+    display:flex;
+    flex-wrap:wrap;
+    gap:15px;
+    margin-top:30px;
+}
+
+.skills span{
+    background:#222;
+    padding:12px 20px;
+    border-radius:30px;
+    border:1px solid #2a57b9;
+    transition:.3s;
+}
+
+.skills span:hover{
+    background:#6583d4;
+}
+
+/* ===========================
+   PROJECTS
+=========================== */
+
+.project{
+    background:#1d1d1d;
+    padding:25px;
+    margin-top:25px;
+    border-left:5px solid #345bda;
+    border-radius:8px;
+    transition:.3s;
+}
+
+.project:hover{
+    transform:translateY(-5px);
+}
+
+.project p{
+    margin-top:10px;
+    color:#ccc;
+}
+
+/* ===========================
+   SERVICES
+=========================== */
+
+.services{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:25px;
+    margin-top:30px;
+}
+
+.card{
+    background:#1d1d1d;
+    padding:30px;
+    border-radius:8px;
+    transition:.3s;
+    text-align:center;
+}
+
+.card:hover{
+    transform:translateY(-5px);
+}
+
+.card h3{
+    color:#a4c5ba;
+    margin-bottom:15px;
+}
+
+.card p{
+    color:#ccc;
+}
+
+/* ===========================
+   CONTACT
+=========================== */
+
+#contact p{
+    margin:15px 0;
+}
+
+.socials{
+    margin-top:25px;
+}
+
+.socials a{
+    display:inline-block;
+    margin-right:20px;
+    color:#9b5cff;
+    transition:.3s;
+}
+
+.socials a:hover{
+    color:#fff;
+}
+
+/* ===========================
+   FOOTER
+=========================== */
+
+footer{
+    text-align:center;
+    padding:30px;
+    background:#1a1a1a;
+    color:#bbb;
+}
+
+/* ===========================
+   RESPONSIVE
+=========================== */
+
+@media(max-width:768px){
+
+nav{
+    display:none;
+    position:absolute;
+    top:70px;
+    left:0;
+    width:100%;
+    background:#1a1a1a;
+}
+
+nav.active{
+    display:block;
+}
+
+nav ul{
+    flex-direction:column;
+    text-align:center;
+    padding:20px 0;
+    gap:20px;
+}
+
+.menu-btn{
+    display:block;
+}
+
+.hero h1{
+    font-size:38px;
+}
+
+.hero h3{
+    font-size:22px;
+}
+
+.buttons .btn,
+.buttons .btn-outline{
+    display:block;
+    margin:15px auto;
+    width:220px;
+}
+
+}
